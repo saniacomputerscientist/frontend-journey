@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sania Shaukat | Frontend Learning Hub</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7fb;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #ffffff;
+      text-align: center;
+      padding: 3.5rem 1.5rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      max-width: 620px;
+      margin: 0 auto 1.5rem auto;
+      color: #e2e8f0;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .social-links a {
+      text-decoration: none;
+      background-color: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      padding: 0.5rem 1.2rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      transition: background-color 0.25s ease, transform 0.2s ease;
+    }
+
+    .social-links a:hover {
+      background-color: #ffffff;
+      color: #1e3a8a;
+      transform: translateY(-2px);
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    .section-title {
+      font-size: 1.4rem;
+      margin-bottom: 0.4rem;
+      color: #0f172a;
+      border-left: 4px solid #2563eb;
+      padding-left: 0.75rem;
+    }
+
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: #64748b;
+      margin-bottom: 1.75rem;
+      padding-left: 0.95rem;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      border: 1px solid #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.12);
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      margin-bottom: 0.75rem;
+      width: fit-content;
+    }
+
+    .badge-fcc {
+      background-color: #e0e7ff;
+      color: #1e40af;
+    }
+
+    .badge-practice {
+      background-color: #dcfce7;
+      color: #166534;
+    }
+
+    .badge-fun {
+      background-color: #fce7f3;
+      color: #be185d;
+    }
+
+    .card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+      color: #0f172a;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: #475569;
+      margin-bottom: 1.25rem;
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      background-color: #2563eb;
+      color: #ffffff;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #1d4ed8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+      color: #64748b;
+      font-size: 0.9rem;
+      border-top: 1px solid #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sania Shaukat</h1>
+    <p>Aspiring Frontend Developer — A collection of my guided labs and practice exercises while learning HTML5 & CSS3.</p>
+    <div class="social-links">
+      <a href="https://github.com" target="_blank">GitHub Repository</a>
+      <a href="https://linkedin.com" target="_blank">LinkedIn Profile</a>
+    </div>
+  </header>
+
+  <main>
+    <h2 class="section-title">freeCodeCamp Curriculum & Practice Labs</h2>
+    <p class="section-subtitle">Hands-on coding exercises built while completing the freeCodeCamp Responsive Web Design curriculum.</p>
+
+    <div class="projects-grid">
+      <!-- Lab 1 -->
+      <article class="card">
+        <div>
+          <span class="badge badge-fcc">freeCodeCamp Lab • HTML & CSS</span>
+          <h3>Food Recipe Card</h3>
+          <p>Practiced CSS styling, typography, and structured lists through a guided recipe card layout.</p>
+        </div>
+        <a href="Food-recipe-card.html" class="btn" target="_blank">View Live Lab →</a>
+      </article>
+
+      <!-- Lab 2 -->
+      <article class="card">
+        <div>
+          <span class="badge badge-fcc">freeCodeCamp Lab • HTML & CSS</span>
+          <h3>Syntax Coffee Page</h3>
+          <p>Practiced CSS box model, spacing, and receipt-style menu formatting.</p>
+        </div>
+        <a href="syntax-coffee-page.html" class="btn" target="_blank">View Live Lab →</a>
+      </article>
+
+      <!-- Lab 3 -->
+      <article class="card">
+        <div>
+          <span class="badge badge-fcc">freeCodeCamp Lab • HTML5</span>
+          <h3>Event Hub Page</h3>
+          <p>Built during HTML5 lessons to practice semantic tags, sections, and image embedding.</p>
+        </div>
+        <a href="Event-Hub.html" class="btn" target="_blank">View Live Lab →</a>
+      </article>
+
+      <!-- Lab 4 -->
+      <article class="card">
+        <div>
+          <span class="badge badge-fcc">freeCodeCamp Lab • HTML5</span>
+          <h3>Travel Agency Page</h3>
+          <p>Practiced anchor links, figure captions, and clean semantic HTML structure.</p>
+        </div>
+        <a href="Travel-agency-page.html" class="btn" target="_blank">View Live Lab →</a>
+      </article>
+
+      <!-- Lab 5 -->
+      <article class="card">
+        <div>
+          <span class="badge badge-fcc">freeCodeCamp Lab • HTML5</span>
+          <h3>Cat Photo App</h3>
+          <p>Foundational freeCodeCamp exercise covering basic HTML elements, forms, and input types.</p>
+        </div>
+        <a href="CatphotoApp.html" class="btn" target="_blank">View Live Lab →</a>
+      </article>
+
+      <!-- Lab 6 -->
+      <article class="card">
+        <div>
+          <span class="badge badge-fcc">freeCodeCamp Lab • HTML5</span>
+          <h3>Books Information Page</h3>
+          <p>Structured HTML content practice focusing on headings, lists, and clean markup.</p>
+        </div>
+        <a href="Booksinformation.html.html" class="btn" target="_blank">View Live Lab →</a>
+      </article>
+
+      <!-- Practice 7 -->
+      <article class="card">
+        <div>
+          <span class="badge badge-practice">Self Practice • CSS3</span>
+          <h3>CSS Styling Sandbox</h3>
+          <p>Personal practice file used to test and experiment with CSS selectors and layouts.</p>
+        </div>
+        <a href="CSS-practice.html" class="btn" target="_blank">View Live Page →</a>
+      </article>
+
+      <!-- Creative 8 -->
+      <article class="card">
+        <div>
+          <span class="badge badge-fun">Creative • AI-Assisted</span>
+          <h3>Interactive Birthday Page</h3>
+          <p>A personalized, interactive celebration webpage created with AI assistance for a friend.</p>
+        </div>
+        <a href="Falak-birthday.html" class="btn" target="_blank">View Live Page →</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <p>Built by Sania Shaukat • Documenting my HTML5 & CSS3 Learning Journey 🚀</p>
+  </footer>
+
+</body>
+</html>
