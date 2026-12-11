@@ -49,11 +49,30 @@ This project combines heartfelt birthday prayers (Duas), hilarious inside jokes,
 * **CSS3** – Custom pink aesthetic, gradients, card shadows, and responsive styling
 * **JavaScript** – Interactive buttons, audio playback, candle-blowing animations, and content sliders
 * **GitHub Pages** – For hosting and live deployment
+  
+## 💌 Dedication
+*Made with 🌸, 🦋 & ❤️ by **Sania** for **Falak Chaudhary** — Wishing her a year filled with endless happiness!*
 
 ---
 
-## 💌 Dedication
-*Made with 🌸, 🦋 & ❤️ by **Sania** for **Falak Chaudhary** — Wishing her a year filled with endless happiness!*
+### 🌟 Open-Source Contributions
+- **[fmicon](https://github.com):** Contributed plain HTML examples and improved project documentation (**2 Merged PRs** 🎉)
+
+### 🤝 Connect With Me
+- 💼 **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- 💬 Always open to learning, collaborating on beginner-friendly open-source issues, and connecting with fellow developers!
+
+
+### 📬 Connect With Me
+
+
+• LinkedIn: [Sania Shaukat](https://www.linkedin.com/in/sania-shoukat-dev)
+
+• GitHub: [@saniacomputerscientist](https://github.com/saniacomputerscientist)
+
+• Google Developer Profile: [My Profile](https://g.dev/saniacomputerscientist)
+
+
 
 
 *More mini-projects and responsive frontend components will be added here as I continue to learn and grow! Feel free to explore.*
